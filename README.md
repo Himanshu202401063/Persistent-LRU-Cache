@@ -37,9 +37,4 @@ A professional-grade, in-memory **LRU (Least Recently Used) Cache Engine** built
 
 ---
 
-## 🚀 How to Run
 
-1. **Clone the repository:**
-   
-```bash
-   git clone [https://github.com/your-username/Persistent-LRU-Cache-Engine.git](https://github.com/your-username/Persistent-LRU-Cache-Engine.git)
